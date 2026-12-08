@@ -1,0 +1,18 @@
+# Workflow
+# Name of the workflow should be here
+name: Hello
+
+on:
+  workflow_dispatch: 
+
+# Jobs/Stages
+  jobs:
+    name: Say-Hello
+    runs-on: ubuntu-latest
+    
+    # Tasks/Steps
+    steps:
+      name: Say Hello Everyone
+      run: echo "Namaste Dosto"
+        
+# Actions
