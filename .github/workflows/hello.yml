@@ -6,10 +6,10 @@ on:
   workflow_dispatch: 
 
 # Jobs/Stages
-  jobs:
-    name: Say-Hello
-    runs-on: ubuntu-latest
-    
+jobs:
+  name: Say-Hello
+  runs-on: ubuntu-latest
+  
     # Tasks/Steps
     steps:
       name: Say Hello Everyone
