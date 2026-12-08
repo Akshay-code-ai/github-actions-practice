@@ -7,12 +7,12 @@ on:
 
 # Jobs/Stages
 jobs:
-  - name: say-hello
-  runs-on: ubuntu-latest
+  say-hello:
+    runs-on: ubuntu-latest
   
-  # Tasks/Steps
-  steps:
-    - name: Say Hello Everyone
-    run: echo "Namaste Dosto"
+    # Tasks/Steps
+    steps:
+      - name: Say Hello Everyone
+        run: echo "Namaste Dosto"
         
 # Actions
