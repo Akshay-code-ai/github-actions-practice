@@ -1,0 +1,34 @@
+#workflow name
+name: CI_CD_PIPELINE
+
+on: workflow_dispatch
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: clone_code
+        run: echo "Clone Code"
+
+  test:
+    runs-on: ubuntu-latest
+    needs: code
+    steps:
+      - name: unit_test
+        run: echo "Test the code"
+
+  build:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - name: build-the-code
+        run: echo "Build the Code"
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: deploy-code
+        run: echo "deploy the code"
+        
+    
